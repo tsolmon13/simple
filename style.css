@@ -39,7 +39,7 @@ header {
 .logo {
     font-size: 1.5rem;
     font-weight: bold;
-    color: #6366f1;
+    color: #e74c3c;
 }
 
 .nav-links {
@@ -56,12 +56,12 @@ header {
 }
 
 .nav-links a:hover {
-    color: #6366f1;
+    color: #e74c3c;
 }
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
     color: white;
     padding: 120px 0;
     text-align: center;
@@ -102,7 +102,7 @@ header {
 
 .btn-primary {
     background: white;
-    color: #6366f1;
+    color: #e74c3c;
 }
 
 .btn-primary:hover {
@@ -118,7 +118,7 @@ header {
 
 .btn-secondary:hover {
     background: white;
-    color: #6366f1;
+    color: #e74c3c;
 }
 
 /* About Section */
@@ -235,7 +235,7 @@ header {
 .contact-form input:focus,
 .contact-form textarea:focus {
     outline: none;
-    border-color: #6366f1;
+    border-color: #e74c3c;
 }
 
 .contact-form button {
